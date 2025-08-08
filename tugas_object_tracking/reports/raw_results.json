@@ -1,0 +1,107 @@
+[
+  {
+    "scenario": "perubahan_skala_objek",
+    "description": "Object Scale Change - Testing zoom in/out scenarios",
+    "video_info": {
+      "fps": 29,
+      "width": 480,
+      "height": 848,
+      "total_frames": 237,
+      "duration": 8.172413793103448
+    },
+    "roi": [
+      151,
+      323,
+      146,
+      147
+    ],
+    "total_frames": 237,
+    "kcf_metrics": {
+      "fps": 35.350364143761624,
+      "success_rate": 100.0,
+      "avg_time_ms": 28.288251740017017,
+      "successful_frames": 237
+    },
+    "csrt_metrics": {
+      "fps": 6.2476305325765225,
+      "success_rate": 100.0,
+      "avg_time_ms": 160.0606813712462,
+      "successful_frames": 237
+    },
+    "output_files": {
+      "kcf_video": "tugas_object_tracking\\output\\perubahan_skala_objek_KCF.mp4",
+      "csrt_video": "tugas_object_tracking\\output\\perubahan_skala_objek_CSRT.mp4"
+    },
+    "timestamp": "2025-08-08T22:08:08.475872"
+  },
+  {
+    "scenario": "occlusion_sebagian",
+    "description": "Partial Occlusion - Testing object partially hidden",
+    "video_info": {
+      "fps": 29,
+      "width": 480,
+      "height": 848,
+      "total_frames": 237,
+      "duration": 8.172413793103448
+    },
+    "roi": [
+      147,
+      328,
+      154,
+      141
+    ],
+    "total_frames": 237,
+    "kcf_metrics": {
+      "fps": 32.99297782810927,
+      "success_rate": 100.0,
+      "avg_time_ms": 30.309479950852534,
+      "successful_frames": 237
+    },
+    "csrt_metrics": {
+      "fps": 5.876804587734774,
+      "success_rate": 100.0,
+      "avg_time_ms": 170.160498800157,
+      "successful_frames": 237
+    },
+    "output_files": {
+      "kcf_video": "tugas_object_tracking\\output\\occlusion_sebagian_KCF.mp4",
+      "csrt_video": "tugas_object_tracking\\output\\occlusion_sebagian_CSRT.mp4"
+    },
+    "timestamp": "2025-08-08T22:09:01.599606"
+  },
+  {
+    "scenario": "perubahan_pencahayaan",
+    "description": "Lighting Changes - Testing illumination variations",
+    "video_info": {
+      "fps": 29,
+      "width": 480,
+      "height": 848,
+      "total_frames": 237,
+      "duration": 8.172413793103448
+    },
+    "roi": [
+      149,
+      325,
+      151,
+      145
+    ],
+    "total_frames": 237,
+    "kcf_metrics": {
+      "fps": 26.32693933434441,
+      "success_rate": 100.0,
+      "avg_time_ms": 37.98390641997132,
+      "successful_frames": 237
+    },
+    "csrt_metrics": {
+      "fps": 6.207745766316655,
+      "success_rate": 100.0,
+      "avg_time_ms": 161.08907124161217,
+      "successful_frames": 237
+    },
+    "output_files": {
+      "kcf_video": "tugas_object_tracking\\output\\perubahan_pencahayaan_KCF.mp4",
+      "csrt_video": "tugas_object_tracking\\output\\perubahan_pencahayaan_CSRT.mp4"
+    },
+    "timestamp": "2025-08-08T22:09:54.339850"
+  }
+]

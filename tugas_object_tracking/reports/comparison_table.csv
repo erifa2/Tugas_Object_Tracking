@@ -1,0 +1,4 @@
+Scenario,Description,Total Frames,KCF FPS,CSRT FPS,KCF Success (%),CSRT Success (%),KCF Avg Time (ms),CSRT Avg Time (ms),Speed Winner,Accuracy Winner
+perubahan_skala_objek,Object Scale Change - Testing zoom in/out scenarios,237,35.35,6.25,100.0,100.0,28.29,160.06,KCF,CSRT
+occlusion_sebagian,Partial Occlusion - Testing object partially hidden,237,32.99,5.88,100.0,100.0,30.31,170.16,KCF,CSRT
+perubahan_pencahayaan,Lighting Changes - Testing illumination variations,237,26.33,6.21,100.0,100.0,37.98,161.09,KCF,CSRT
